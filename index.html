@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EARNING COMMUNITY</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '2685560728551353');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2685560728551353&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #10151d;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+  padding: 45px 25px;
+  background: #19222e;
+  border: 1px solid #354252;
+  border-radius: 14px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.35);
+}
+
+.line {
+  width: 65px;
+  height: 3px;
+  background: #c9a45c;
+  margin: 0 auto 28px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #e8c77f;
+  margin-bottom: 28px;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #c3ccd6;
+  margin-bottom: 32px;
+}
+
+.join-btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: #c9a45c;
+  color: #111820;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 2px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.join-btn:active {
+  transform: scale(.98);
+}
+
+.footer {
+  margin-top: 28px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #aab5c2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="line"></div>
+
+  <h1>EARNING COMMUNITY</h1>
+
+  <div class="description">
+    Welcome to our official channel.<br>
+    Join now to access channel updates and information.
+  </div>
+
+  <a href="https://t.me/+F6XhsWRG7RgzMDJl"
+     class="join-btn"
+     id="joinBtn">
+     JOIN NOW
+  </a>
+
+  <div class="footer">
+    OFFICIAL CHANNEL
+  </div>
+
+  <div class="line" style="margin:28px auto 0;"></div>
+
+</div>
+
+<script>
+const channelLink = "https://t.me/+F6XhsWRG7RgzMDJl";
+let redirected = false;
+
+function joinChannel(trackSubscribe = false) {
+  if (redirected) return;
+
+  redirected = true;
+
+  if (trackSubscribe && typeof fbq === 'function') {
+
+    // Track Subscribe Event
+    fbq('track', 'Subscribe');
+
+    // Give Pixel time to send event
+    setTimeout(function() {
+      window.location.href = channelLink;
+    }, 800);
+
+  } else {
+    window.location.href = channelLink;
+  }
+}
+
+// JOIN NOW click tracking
+document.getElementById('joinBtn').addEventListener('click', function(e) {
+  e.preventDefault();
+  joinChannel(true);
+});
+
+// Automatic redirect after 2 seconds
+setTimeout(function() {
+  joinChannel(false);
+}, 2000);
+</script>
+
+</body>
+</html>
